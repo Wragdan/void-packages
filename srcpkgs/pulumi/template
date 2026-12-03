@@ -1,6 +1,6 @@
 # Template file for 'pulumi'
 pkgname=pulumi
-version=3.190.0
+version=3.279.0
 revision=1
 build_style=fetch
 short_desc="The pulumi cli"
@@ -8,7 +8,7 @@ maintainer="Wragdan <17775924+Wragdan@users.noreply.github.com>"
 license="Apache-2.0"
 homepage="https://www.pulumi.com"
 distfiles="https://get.pulumi.com/releases/sdk/${pkgname}-v${version}-linux-x64.tar.gz"
-checksum=a8cda5a0fd20f433e8ced3116bd5f26080a6481194dd20daa6a9b64390857b50
+checksum=4aefe85aec249a7bfe6b6e49b89563cad2405b67eae91e2e45c6b1ce735d54b0
 
 do_install() {
 	TARGET_PATH="opt/${pkgname}"
