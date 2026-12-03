@@ -1,6 +1,6 @@
 # Template file for 'fnm'
 pkgname=fnm
-version=1.38.1
+version=1.39.0
 revision=1
 build_style=cargo
 hostmakedepends="pkg-config"
@@ -12,4 +12,4 @@ license="GPL-3.0-or-later"
 homepage="https://github.com/Schniz/fnm"
 #changelog=""
 distfiles="https://github.com/Schniz/fnm/archive/refs/tags/v${version}.tar.gz"
-checksum=c24e4c26183a4d88a33e343902ed2d45da23e78c66b2a696a7420eb86deddda9
+checksum=224081a677a02acd9f972885e824a98fa3843f5b778b28400ad5af97752f6127
